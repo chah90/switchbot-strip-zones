@@ -1,0 +1,73 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SwitchBot Strip Zones",
+        "description": "Einen Streifen aus SwitchBot Bluetooth wählen oder die Zugangsdaten manuell eingeben.",
+        "data": {
+          "source_entry": "RGBICWW-Streifen"
+        }
+      },
+      "manual": {
+        "title": "Zugangsdaten des Streifens",
+        "description": "Der RGBICWW-Streifen muss sich in Reichweite eines verbindungsfähigen Adapters oder Proxys befinden.",
+        "data": {
+          "address": "Bluetooth-Adresse",
+          "key_id": "Schlüssel-ID",
+          "encryption_key": "Schlüssel"
+        }
+      },
+      "layout": {
+        "title": "Segmente zuordnen",
+        "description": "Leuchten durch Kommas trennen, Bereiche einer Leuchte mit + verbinden. Beispiel: Enden: 0+5, Mitte: 2-3.",
+        "data": {
+          "segment_count": "Physische Segmentanzahl",
+          "zones": "Zonenbereiche",
+          "blend_mode": "Farbverlauf",
+          "colors_per_packet": "Farben pro Bluetooth-Paket"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Eine gültige Bluetooth-Adresse eingeben.",
+      "invalid_key_format": "Eine zweistellige Schlüssel-ID und einen 32-stelligen Schlüssel hexadezimal eingeben.",
+      "not_found": "Kein verbindungsfähiger Adapter oder Proxy hat diesen Streifen gesehen.",
+      "strip_not_seen": "Für diese Adresse wurde kein passendes RGBICWW-Funksignal erkannt.",
+      "invalid_key": "Der Streifen hat den Schlüssel abgelehnt.",
+      "invalid_source_key": "Der gespeicherte Schlüssel wurde abgelehnt. Einen Ersatz manuell eingeben.",
+      "invalid_number": "Eine ganze Zahl im unterstützten Bereich eingeben.",
+      "invalid_zones": "Überschneidungsfreie Bereiche innerhalb der Segmentanzahl eingeben."
+    },
+    "abort": {
+      "already_configured": "Der Streifen ist bereits eingerichtet. Geänderte Zugangsdaten wurden übernommen."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Segmente zuordnen",
+        "description": "Leuchten durch Kommas trennen, Bereiche einer Leuchte mit + verbinden. Beispiel: Enden: 0+5, Mitte: 2-3.",
+        "data": {
+          "segment_count": "Physische Segmentanzahl",
+          "zones": "Zonenbereiche",
+          "blend_mode": "Farbverlauf",
+          "colors_per_packet": "Farben pro Bluetooth-Paket"
+        }
+      }
+    },
+    "error": {
+      "invalid_number": "Eine ganze Zahl im unterstützten Bereich eingeben.",
+      "invalid_zones": "Überschneidungsfreie Bereiche innerhalb der Segmentanzahl eingeben."
+    }
+  },
+  "selector": {
+    "blend_mode": {
+      "options": {
+        "rgb": "RGB",
+        "hsv": "HSV",
+        "oklab": "OKLab",
+        "oklch": "OKLCH"
+      }
+    }
+  }
+}

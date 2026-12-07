@@ -1,0 +1,73 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SwitchBot Strip Zones",
+        "description": "Choose a strip from SwitchBot Bluetooth, or enter credentials manually.",
+        "data": {
+          "source_entry": "RGBICWW strip"
+        }
+      },
+      "manual": {
+        "title": "Strip credentials",
+        "description": "Keep the RGBICWW strip in range of a connectable adapter or proxy.",
+        "data": {
+          "address": "Bluetooth address",
+          "key_id": "Key ID",
+          "encryption_key": "Encryption key"
+        }
+      },
+      "layout": {
+        "title": "Strip layout",
+        "description": "Separate lights with commas and join ranges with +. For example: Ends: 0+5, Middle: 2-3.",
+        "data": {
+          "segment_count": "Physical segment count",
+          "zones": "Zone ranges",
+          "blend_mode": "Blend mode",
+          "colors_per_packet": "Colours per Bluetooth packet"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Enter a valid Bluetooth address.",
+      "invalid_key_format": "Enter a two-digit key ID and a 32-digit encryption key in hexadecimal.",
+      "not_found": "No connectable adapter or proxy has seen this strip.",
+      "strip_not_seen": "No matching RGBICWW strip advertisement found at this address.",
+      "invalid_key": "The strip did not accept the key.",
+      "invalid_source_key": "The stored key was rejected. Choose manual setup to supply a replacement.",
+      "invalid_number": "Enter a whole number in the supported range.",
+      "invalid_zones": "Enter non-overlapping ranges within the segment count."
+    },
+    "abort": {
+      "already_configured": "This strip is already configured. Its credentials were updated if they changed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Strip layout",
+        "description": "Separate lights with commas and join ranges with +. For example: Ends: 0+5, Middle: 2-3.",
+        "data": {
+          "segment_count": "Physical segment count",
+          "zones": "Zone ranges",
+          "blend_mode": "Blend mode",
+          "colors_per_packet": "Colours per Bluetooth packet"
+        }
+      }
+    },
+    "error": {
+      "invalid_number": "Enter a whole number in the supported range.",
+      "invalid_zones": "Enter non-overlapping ranges within the segment count."
+    }
+  },
+  "selector": {
+    "blend_mode": {
+      "options": {
+        "rgb": "RGB",
+        "hsv": "HSV",
+        "oklab": "OKLab",
+        "oklch": "OKLCH"
+      }
+    }
+  }
+}

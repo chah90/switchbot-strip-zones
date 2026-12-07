@@ -1,0 +1,5 @@
+# Home Assistant's matching test fixtures and Bluetooth integration dependency.
+pytest-homeassistant[bluetooth]==2026.12.0
+PySwitchbot==3.8.4
+bleak==3.0.2
+dbus-fast==5.2.0
